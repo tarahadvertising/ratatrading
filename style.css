@@ -68,13 +68,13 @@
         .carousel-item__container {
           @apply flex w-full flex-col;
           .carousel-item__title {
-            @apply text-center font-serif text-4xl font-normal leading-normal text-secondary-500 md:text-left md:text-3xl lg:text-left lg:text-5xl lg:font-medium lg:leading-tight 2xl:text-7xl 2xl:leading-tight;
+            @apply text-center font-serif text-3xl font-normal leading-normal text-secondary-500 md:text-left md:text-3xl lg:text-left lg:text-5xl lg:font-medium lg:leading-tight 2xl:text-7xl 2xl:leading-tight;
           }
           .carousel-item__description {
-            @apply mt-5 w-full text-center text-lg font-normal leading-relaxed text-white md:text-left md:text-base lg:text-left lg:text-base 2xl:text-lg;
+            @apply mt-5 w-full text-center text-base font-normal leading-relaxed text-white md:text-left md:text-base lg:text-left lg:text-base 2xl:text-lg;
           }
           .carousel-item__btn {
-            @apply mx-auto mb-7 mt-9 w-auto self-start rounded-full bg-secondary-500 px-4 py-2 font-semibold text-gray-900 transition duration-300 ease-in-out hover:bg-primary-400 hover:text-white md:mx-0 md:mb-0 lg:mx-0 lg:mb-0;
+            @apply mx-auto mb-7 mt-9 w-auto self-start rounded-full bg-secondary-500 px-4 py-2 text-sm font-semibold text-gray-900 transition duration-300 ease-in-out hover:bg-primary-400 hover:text-white md:mx-0 md:mb-0 lg:mx-0 lg:mb-0 lg:text-base;
           }
         }
       }
