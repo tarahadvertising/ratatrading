@@ -4,8 +4,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Arial', 'sans-serif'],
-        serif: ['Times', 'serif'],
+        sans: ['Geist', 'sans-serif'],
+        serif: ['Zilla Slab', 'serif'],
         mono: ['Courier New', 'monospace'],
       },
       backgroundImage: (theme) => ({
@@ -16,33 +16,36 @@ export default {
       colors: {
         whatsapp: '#25D366',
         primary: {
-          50: '#E2EAB8',
-          100: '#C5D09C',
-          200: '#A8B882',
-          300: '#8B9A53',
-          400: '#7A8E3D',
-          500: '#99CC00',
-          600: '#88B300',
-          700: '#779B00',
-          800: '#668600',
-          900: '#557A00',
+          50: '#E0E9F2',
+          100: '#B3CAE0',
+          200: '#80A8CC',
+          300: '#4E86B8',
+          400: '#266BA3',
+          500: '#0A4E8A',
+          600: '#094678',
+          700: '#083B64',
+          800: '#072F4F',
+          900: '#06253F',
         },
         secondary: {
-          50: '#F8E1B3',
-          100: '#F1C88A',
-          200: '#EAB263',
-          300: '#E19A3C',
-          400: '#D68A29',
-          500: '#EE8800',
-          600: '#D57B00',
-          700: '#BD6E00',
-          800: '#A86100',
-          900: '#8D5200',
+          50: '#F9F2D9',
+          100: '#F2E4B3',
+          200: '#EAD78A',
+          300: '#E0C956',
+          400: '#D8C036',
+          500: '#DCBA28',
+          600: '#C4A522',
+          700: '#A98B1D',
+          800: '#8C7118',
+          900: '#705814',
         },
       },
       animation: {
         slideDown: 'slideDown 0.5s ease-in-out forwards',
         MenuSlideDown: 'MenuSlideDown 0.5s ease-in-out forwards',
+      },
+      fontSize: {
+        'xs-custom': '10px',
       },
       keyframes: {
         slideDown: {
@@ -58,5 +61,5 @@ export default {
       },
     },
   },
-  plugins: [require('tailwindcss-filters')],
+  plugins: [],
 };

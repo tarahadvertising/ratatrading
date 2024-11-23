@@ -1,10 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Geist', sans-serif;
     line-height: 1.5;
     font-weight: 400;
 
@@ -21,10 +23,12 @@
   html {
     scroll-behavior: smooth;
     @apply scroll-pt-20 lg:scroll-pt-14;
+    height: 100%;
   }
 
   body {
     overflow-x: hidden;
+    height: 100%;
   }
 
   a {
@@ -33,6 +37,153 @@
 }
 
 @layer components {
+  .carousel {
+    @apply relative flex h-[685px] w-full overflow-hidden md:h-[450px] lg:h-[650px];
+    .carousel__nav {
+      @apply absolute bottom-0 left-0 z-20 bg-white;
+      .carousel__arrow {
+        @apply relative inline-block cursor-pointer px-4 py-3;
+        .carousel__icon {
+          @apply inline-block w-4 fill-[#5d5d5d] align-middle;
+        }
+        &:nth-child(1):after {
+          content: '';
+          right: -3px;
+          position: absolute;
+          width: 1px;
+          background-color: #b0b0b0;
+          height: 14px;
+          top: 50%;
+          margin-top: -7px;
+        }
+      }
+    }
+    .carousel-item {
+      @apply visible absolute z-0 flex h-full w-full flex-shrink-0 items-center justify-end transition-all duration-700;
+      .carousel-item__image {
+        @apply order-2 h-[200%] w-full basis-3/5 self-end bg-cover bg-right bg-no-repeat md:h-full md:w-3/5 md:bg-contain lg:h-full lg:w-3/5 lg:bg-contain;
+      }
+      .carousel-item__info {
+        @apply left-0 order-1 m-auto flex h-full w-full flex-row justify-center p-5 md:w-2/5 md:flex-col md:p-5 lg:w-2/5 lg:flex-col lg:p-0;
+        .carousel-item__container {
+          @apply flex w-full flex-col;
+          .carousel-item__title {
+            @apply text-center font-serif text-4xl font-normal leading-normal text-secondary-500 md:text-left md:text-3xl lg:text-left lg:text-5xl lg:font-medium lg:leading-tight 2xl:text-7xl 2xl:leading-tight;
+          }
+          .carousel-item__description {
+            @apply mt-5 w-full text-center text-lg font-normal leading-relaxed text-white md:text-left md:text-base lg:text-left lg:text-base 2xl:text-lg;
+          }
+          .carousel-item__btn {
+            @apply mx-auto mb-7 mt-9 w-auto self-start rounded-full bg-secondary-500 px-4 py-2 font-semibold text-gray-900 transition duration-300 ease-in-out hover:bg-primary-400 hover:text-white md:mx-0 md:mb-0 lg:mx-0 lg:mb-0;
+          }
+        }
+      }
+      &.carousel-item--1 {
+        .carousel-item__image {
+          @apply bg-[url('/images/slider-16.jpg')];
+        }
+      }
+      &.carousel-item--2 {
+        .carousel-item__image {
+          @apply bg-[url('/images/slider-17.png')];
+        }
+      }
+      &.carousel-item--3 {
+        .carousel-item__image {
+          @apply bg-[url('/images/slider-18.png')];
+        }
+      }
+      &.carousel-item--4 {
+        .carousel-item__image {
+          @apply bg-[url('/images/slider-19.png')];
+        }
+      }
+      &.active {
+        @apply visible z-10 grid md:flex lg:flex;
+        .carousel-item__subtitle,
+        .carousel-item__title,
+        .carousel-item__description,
+        .carousel-item__btn {
+          transform: translateY(0);
+          opacity: 1;
+          transition: 0.6s all ease-in-out;
+          visibility: visible;
+        }
+        .carousel-item__image {
+          transition: 0.6s all ease-in-out;
+          transform: translateX(0);
+        }
+      }
+    }
+  }
+
+  .loader {
+    animation: rotate 1s infinite;
+    height: 50px;
+    width: 50px;
+  }
+
+  .loader:before,
+  .loader:after {
+    border-radius: 50%;
+    content: '';
+    display: block;
+    height: 20px;
+    width: 20px;
+  }
+  .loader:before {
+    animation: ball1 1s infinite;
+    background-color: #0a4e8a;
+    box-shadow: 30px 0 0 #dcba28;
+    margin-bottom: 10px;
+  }
+  .loader:after {
+    animation: ball2 1s infinite;
+    background-color: #dcba28;
+    box-shadow: 30px 0 0 #0a4e8a;
+  }
+
+  @keyframes rotate {
+    0% {
+      transform: rotate(0deg) scale(0.8);
+    }
+    50% {
+      transform: rotate(360deg) scale(1.2);
+    }
+    100% {
+      transform: rotate(720deg) scale(0.8);
+    }
+  }
+
+  @keyframes ball1 {
+    0% {
+      box-shadow: 30px 0 0 #dcba28;
+    }
+    50% {
+      box-shadow: 0 0 0 #dcba28;
+      margin-bottom: 0;
+      transform: translate(15px, 15px);
+    }
+    100% {
+      box-shadow: 30px 0 0 #dcba28;
+      margin-bottom: 10px;
+    }
+  }
+
+  @keyframes ball2 {
+    0% {
+      box-shadow: 30px 0 0 #0a4e8a;
+    }
+    50% {
+      box-shadow: 0 0 0 #0a4e8a;
+      margin-top: -20px;
+      transform: translate(15px, 15px);
+    }
+    100% {
+      box-shadow: 30px 0 0 #0a4e8a;
+      margin-top: 0;
+    }
+  }
 }
 
 @layer utilities {
@@ -42,4 +193,31 @@
   .active {
     @apply text-primary-500;
   }
+}
+
+.carousel-item__image {
+  position: relative;
+  transform: translateX(100%);
+  transition: 0.6s all ease-in-out;
+}
+
+.carousel-item__title {
+  transform: translateY(25%);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.6s all ease-in-out;
+}
+
+.carousel-item__description {
+  transform: translateY(25%);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.6s all ease-in-out;
+}
+
+.carousel-item__btn {
+  transform: translateY(25%);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.6s all ease-in-out;
 }
