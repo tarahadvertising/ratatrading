@@ -1,5 +1,6 @@
 import './style.css';
 import $ from 'jquery';
+import AOS from 'aos';
 import 'aos/dist/aos.css';
 
 window.addEventListener('load', () => {
@@ -12,11 +13,11 @@ window.addEventListener('load', () => {
 window.onscroll = function () {
   var header = document.getElementById('header');
   if (window.scrollY > 50) {
-    header.classList.add('fixed', 'animate-slideDown');
+    header.classList.add('fixed', 'animate-slideDown', 'drop-shadow-md');
     logo.classList.add('lg:w-2/5', 'w-2/5');
     logo.classList.remove('lg:w-2/4', 'w-3/5');
   } else {
-    header.classList.remove('fixed', 'animate-slideDown');
+    header.classList.remove('fixed', 'animate-slideDown', 'drop-shadow-md');
     logo.classList.add('lg:w-2/4', 'w-3/5');
     logo.classList.remove('lg:w-2/5', 'w-2/5');
   }
@@ -71,23 +72,23 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 });
 
-// AOS.init({
-//   disable: false,
-//   startEvent: 'DOMContentLoaded',
-//   initClassName: 'aos-init',
-//   animatedClassName: 'aos-animate',
-//   useClassNames: false,
-//   disableMutationObserver: false,
-//   debounceDelay: 50,
-//   throttleDelay: 99,
-//   offset: 120,
-//   delay: 0,
-//   duration: 700,
-//   easing: 'ease',
-//   once: false,
-//   mirror: false,
-//   anchorPlacement: 'top-bottom',
-// });
+AOS.init({
+  disable: false,
+  startEvent: 'DOMContentLoaded',
+  initClassName: 'aos-init',
+  animatedClassName: 'aos-animate',
+  useClassNames: false,
+  disableMutationObserver: false,
+  debounceDelay: 50,
+  throttleDelay: 99,
+  offset: 120,
+  delay: 0,
+  duration: 700,
+  easing: 'ease',
+  once: false,
+  mirror: false,
+  anchorPlacement: 'top-bottom',
+});
 
 history.scrollRestoration = 'manual';
 

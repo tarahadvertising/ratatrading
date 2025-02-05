@@ -40,7 +40,7 @@
   .carousel {
     @apply relative flex h-[685px] w-full overflow-hidden md:h-[450px] lg:h-[650px];
     .carousel__nav {
-      @apply absolute bottom-0 left-0 z-20 bg-white;
+      @apply absolute bottom-[49%] left-0 z-20 bg-white lg:bottom-0;
       .carousel__arrow {
         @apply relative inline-block cursor-pointer px-4 py-3;
         .carousel__icon {
@@ -74,7 +74,7 @@
             @apply mt-5 w-full text-center text-base font-normal leading-relaxed text-white md:text-left md:text-base lg:text-left lg:text-base 2xl:text-lg;
           }
           .carousel-item__btn {
-            @apply mx-auto mb-7 mt-9 w-auto self-start rounded-full bg-secondary-500 px-4 py-2 text-sm font-semibold text-gray-900 transition duration-300 ease-in-out hover:bg-primary-400 hover:text-white md:mx-0 md:mb-0 lg:mx-0 lg:mb-0 lg:text-base;
+            @apply mx-auto mb-7 mt-9 w-auto self-start rounded-full bg-secondary-500 px-4 py-2 text-sm font-semibold text-primary-500 transition duration-300 ease-in-out hover:bg-primary-400 hover:text-white md:mx-0 md:mb-0 lg:mx-0 lg:mb-0 lg:text-base;
           }
         }
       }
