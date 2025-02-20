@@ -68,7 +68,7 @@
         .carousel-item__container {
           @apply flex w-full flex-col;
           .carousel-item__title {
-            @apply text-center font-serif text-3xl font-normal leading-normal text-secondary-500 md:text-left md:text-3xl lg:text-left lg:text-5xl lg:font-medium lg:leading-tight 2xl:text-7xl 2xl:leading-tight;
+            @apply text-center font-serif text-3xl font-normal leading-normal text-primary-500 md:text-left md:text-3xl lg:text-left lg:text-5xl lg:font-medium lg:leading-tight 2xl:text-7xl 2xl:leading-tight;
           }
           .carousel-item__description {
             @apply mt-5 w-full text-center text-base font-normal leading-relaxed text-white md:text-left md:text-base lg:text-left lg:text-base 2xl:text-lg;
@@ -80,22 +80,17 @@
       }
       &.carousel-item--1 {
         .carousel-item__image {
-          @apply bg-[url('/images/slider-16.jpg')];
+          @apply bg-[url('/images/slide1.png')];
         }
       }
       &.carousel-item--2 {
         .carousel-item__image {
-          @apply bg-[url('/images/slider-17.png')];
+          @apply bg-[url('/images/slide2.png')];
         }
       }
       &.carousel-item--3 {
         .carousel-item__image {
-          @apply bg-[url('/images/slider-18.png')];
-        }
-      }
-      &.carousel-item--4 {
-        .carousel-item__image {
-          @apply bg-[url('/images/slider-19.png')];
+          @apply bg-[url('/images/slide3.png')];
         }
       }
       &.active {
