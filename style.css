@@ -74,7 +74,7 @@
             @apply mt-5 w-full text-center text-base font-normal leading-relaxed text-white md:text-left md:text-base lg:text-left lg:text-base 2xl:text-lg;
           }
           .carousel-item__btn {
-            @apply mx-auto mb-7 mt-9 w-auto self-start rounded-full bg-secondary-500 px-4 py-2 text-sm font-semibold text-primary-500 transition duration-300 ease-in-out hover:bg-primary-400 hover:text-white md:mx-0 md:mb-0 lg:mx-0 lg:mb-0 lg:text-base;
+            @apply mx-auto mb-7 mt-9 w-auto self-start rounded-full bg-primary-500 px-4 py-2 text-sm font-semibold text-white transition duration-300 ease-in-out hover:bg-primary-400 hover:text-white md:mx-0 md:mb-0 lg:mx-0 lg:mb-0 lg:text-base;
           }
         }
       }
@@ -128,14 +128,14 @@
   }
   .loader:before {
     animation: ball1 1s infinite;
-    background-color: #0a4e8a;
-    box-shadow: 30px 0 0 #dcba28;
+    background-color: #fff;
+    box-shadow: 30px 0 0 #e0bb43;
     margin-bottom: 10px;
   }
   .loader:after {
     animation: ball2 1s infinite;
-    background-color: #dcba28;
-    box-shadow: 30px 0 0 #0a4e8a;
+    background-color: #e0bb43;
+    box-shadow: 30px 0 0 #fff;
   }
 
   @keyframes rotate {
@@ -167,15 +167,15 @@
 
   @keyframes ball2 {
     0% {
-      box-shadow: 30px 0 0 #0a4e8a;
+      box-shadow: 30px 0 0 #fff;
     }
     50% {
-      box-shadow: 0 0 0 #0a4e8a;
+      box-shadow: 0 0 0 #fff;
       margin-top: -20px;
       transform: translate(15px, 15px);
     }
     100% {
-      box-shadow: 30px 0 0 #0a4e8a;
+      box-shadow: 30px 0 0 #fff;
       margin-top: 0;
     }
   }
